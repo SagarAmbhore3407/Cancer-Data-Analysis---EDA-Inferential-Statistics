@@ -90,7 +90,7 @@ Two Random Forest Regression models were built:
 
 ## ▶️ How to Run the Project
 1. Clone the repository  
-   `git clone`
+   `git clone 'https://github.com/SagarAmbhore3407/Cancer-Data-Analysis---EDA-Inferential-Statistics'`
 
 2. Install dependencies  
    `pip install -r requirements.txt`
@@ -102,3 +102,4 @@ Two Random Forest Regression models were built:
 
 ## 📎 Project File
 - `Cancer_Data_Analysis.ipynb` – Complete EDA, inferential analysis, and modeling
+
