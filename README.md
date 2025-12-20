@@ -14,6 +14,7 @@ The project also includes machine learning models to predict:
 - **Time Period**: 2015–2024
 - **Total Records**: 50,000
 - **Total Features**: 15
+- **Dataset Download Link**: - https://www.kaggle.com/datasets/zahidmughal2343/global-cancer-patients-2015-2024/data
 
 ### Key Features
 - Demographics: Age, Gender, Country/Region, Year
@@ -91,15 +92,19 @@ Two Random Forest Regression models were built:
 ## ▶️ How to Run the Project
 1. Clone the repository  
    `git clone 'https://github.com/SagarAmbhore3407/Cancer-Data-Analysis---EDA-Inferential-Statistics'`
+   
+   - **Note:** If dataset csv file is empty. You can refer given below dataset link:
+      'https://www.kaggle.com/datasets/zahidmughal2343/global-cancer-patients-2015-2024/data'
 
-2. Install dependencies  
+3. Install dependencies  
    `pip install -r requirements.txt`
 
-3. Open the notebook  
+4. Open the notebook  
    `jupyter notebook Cancer_Data_Analysis.ipynb`
 
 ---
 
 ## 📎 Project File
 - `Cancer_Data_Analysis.ipynb` – Complete EDA, inferential analysis, and modeling
+
 
